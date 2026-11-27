@@ -22,7 +22,6 @@ import java.util.List;
 
 @Service
 //@RequiredArgsConstructor
-@Profile("prod")
 public class ReviewService {
     private static final Logger logger= LogManager.getLogger(ReviewService.class);
 
