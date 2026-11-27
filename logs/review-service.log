@@ -1,0 +1,366 @@
+2026-11-06 15:25:13 INFO  [background-preinit] Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-11-06 15:25:13 INFO  [main] ReviewServiceApplication - Starting ReviewServiceApplication using Java 23 with PID 35048 (C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService\target\classes started by nvenk in C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService)
+2026-11-06 15:25:13 INFO  [main] ReviewServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-06 15:25:14 INFO  [main] RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-06 15:25:14 INFO  [main] RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 55 ms. Found 1 JPA repository interface.
+2026-11-06 15:25:14 INFO  [main] GenericScope - BeanFactory id=d74b0327-89a1-30b8-8574-52eff9d73903
+2026-11-06 15:25:15 INFO  [main] TomcatWebServer - Tomcat initialized with port 5153 (http)
+2026-11-06 15:25:15 INFO  [main] Http11NioProtocol - Initializing ProtocolHandler ["http-nio-5153"]
+2026-11-06 15:25:15 INFO  [main] StandardService - Starting service [Tomcat]
+2026-11-06 15:25:15 INFO  [main] StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-11-06 15:25:15 INFO  [main] [/] - Initializing Spring embedded WebApplicationContext
+2026-11-06 15:25:15 INFO  [main] ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 1901 ms
+2026-11-06 15:25:15 INFO  [main] LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-06 15:25:15 INFO  [main] Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-11-06 15:25:15 INFO  [main] RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-11-06 15:25:16 INFO  [main] SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-06 15:25:16 INFO  [main] HikariDataSource - HikariPool-1 - Starting...
+2026-11-06 15:25:16 INFO  [main] HikariPool - HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@9a07409
+2026-11-06 15:25:16 INFO  [main] HikariDataSource - HikariPool-1 - Start completed.
+2026-11-06 15:25:16 WARN  [main] deprecation - HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-06 15:25:16 INFO  [main] pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 19.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-06 15:25:17 INFO  [main] JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-06 15:25:19 INFO  [main] LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-06 15:25:19 WARN  [main] JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-06 15:25:21 INFO  [main] Http11NioProtocol - Starting ProtocolHandler ["http-nio-5153"]
+2026-11-06 15:25:21 INFO  [main] TomcatWebServer - Tomcat started on port 5153 (http) with context path '/'
+2026-11-06 15:25:21 INFO  [main] ReviewServiceApplication - Started ReviewServiceApplication in 8.438 seconds (process running for 9.395)
+2026-11-06 15:25:42 INFO  [http-nio-5153-exec-7] [/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-06 15:25:42 INFO  [http-nio-5153-exec-7] DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-11-06 15:25:42 INFO  [http-nio-5153-exec-7] DispatcherServlet - Completed initialization in 2 ms
+2026-11-06 15:25:43 INFO  [http-nio-5153-exec-7] ReviewController - Calling the review service to create the review.
+2026-11-06 15:25:43 INFO  [http-nio-5153-exec-7] ReviewService - createReview :: Creating or Adding a review started.
+2026-11-06 15:25:43 ERROR [http-nio-5153-exec-7] ReviewService - Movie Service unavailable. Reason : Connection refused: getsockopt executing GET http://localhost:5152/movies/51
+2026-11-06 15:25:43 INFO  [http-nio-5153-exec-7] ReviewService - createReview :: Creating or Adding a review started.
+2026-11-06 15:25:43 ERROR [http-nio-5153-exec-7] ReviewService - Movie Service unavailable. Reason : Connection refused: getsockopt executing GET http://localhost:5152/movies/51
+2026-11-06 15:25:44 INFO  [http-nio-5153-exec-7] ReviewService - createReview :: Creating or Adding a review started.
+2026-11-06 15:25:44 ERROR [http-nio-5153-exec-7] ReviewService - Movie Service unavailable. Reason : Connection refused: getsockopt executing GET http://localhost:5152/movies/51
+2026-11-06 15:25:44 ERROR [http-nio-5153-exec-7] ReviewService - Movie Service unavailable. Reason : Movie service is unavailable.
+2026-11-06 15:26:30 INFO  [http-nio-5153-exec-4] ReviewController - Calling the review service to fetch the review for the provided movie id : 3
+2026-11-06 15:26:30 INFO  [http-nio-5153-exec-4] ReviewService - getReviewsByMovie :: Fetching the review for the given movie id : 3
+2026-11-06 16:13:37 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=25m49s85ms649µs200ns).
+2026-11-06 16:19:38 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m333ms630µs200ns).
+2026-11-06 18:13:13 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h50m34s888ms775µs800ns).
+2026-11-06 18:44:24 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=28m11s520ms763µs).
+2026-11-06 19:38:13 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=51m18s169ms521µs300ns).
+2026-11-06 20:59:36 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h18m23s146ms54µs900ns).
+2026-11-06 21:03:02 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3m26s731ms861µs300ns).
+2026-11-06 21:34:56 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=25m53s213ms182µs).
+2026-11-06 21:55:37 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=15m10s997ms686µs600ns).
+2026-11-06 22:10:06 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=11m58s942ms478µs).
+2026-11-07 00:43:26 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2h27m49s970ms179µs200ns).
+2026-11-07 09:42:44 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8h59m18s536ms391µs100ns).
+2026-11-07 09:49:51 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m36s536ms71µs900ns).
+2026-11-07 10:42:12 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48m21s368ms111µs100ns).
+2026-11-07 10:49:31 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m48s417ms705µs200ns).
+2026-11-07 11:16:01 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=13m27s196ms517µs400ns).
+2026-11-07 11:30:29 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m58s89ms51µs500ns).
+2026-11-07 12:18:19 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=44m50s599ms902µs300ns).
+2026-11-07 13:45:08 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h23m48s130ms923µs700ns).
+2026-11-07 13:52:47 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m9s312ms10µs300ns).
+2026-11-07 14:10:07 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=14m19s603ms90µs500ns).
+2026-11-07 14:33:22 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=20m15s371ms520µs900ns).
+2026-11-07 16:31:12 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h53m50s554ms822µs200ns).
+2026-11-07 19:50:37 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h16m54s508ms191µs400ns).
+2026-11-07 20:04:44 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=8m8s311ms644µs800ns).
+2026-11-07 20:19:34 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m19s456ms518µs200ns).
+2026-11-07 20:32:48 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10m44s716ms185µs300ns).
+2026-11-07 20:37:05 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m16s83ms107µs600ns).
+2026-11-07 20:40:50 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m15s85ms737µs900ns).
+2026-11-08 07:34:47 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=10h50m57s31ms343µs900ns).
+2026-11-09 22:20:18 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1d14h42m36s117ms366µs600ns).
+2026-11-09 22:21:21 WARN  [HikariPool-1:connection-adder] PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (d631af0a-40c7-408a-b3cd-92559daf2d7b)
+java.sql.SQLException: ORA-28001: the password has expired
+
+https://docs.oracle.com/error-help/db/ora-28001/
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:715) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:610) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:605) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIfun.processError(T4CTTIfun.java:1701) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.processError(T4CTTIoauthenticate.java:936) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIfun.receive(T4CTTIfun.java:969) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIfun.doRPC(T4CTTIfun.java:237) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.doOAUTH(T4CTTIoauthenticate.java:547) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.doOAUTHWithO5Logon(T4CTTIoauthenticate.java:1746) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.doOAUTH(T4CTTIoauthenticate.java:1493) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.doOAUTH(T4CTTIoauthenticate.java:1433) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CConnection.authenticateWithPassword(T4CConnection.java:2294) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CConnection.authenticateUserForLogon(T4CConnection.java:2231) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CConnection.logon(T4CConnection.java:1155) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.PhysicalConnection.connect(PhysicalConnection.java:1189) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CDriverExtension.getConnection(T4CDriverExtension.java:106) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.OracleDriver.connect(OracleDriver.java:887) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.OracleDriver.connect(OracleDriver.java:694) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731) ~[HikariCP-6.3.3.jar:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1575) [?:?]
+2026-11-09 22:22:27 WARN  [HikariPool-1:connection-adder] PoolBase - HikariPool-1 - Pool is empty, failed to create/setup connection (77d4b21b-f857-48b6-9b66-d31111648965)
+java.sql.SQLException: ORA-28001: the password has expired
+
+https://docs.oracle.com/error-help/db/ora-28001/
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:715) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:610) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoer11.processError(T4CTTIoer11.java:605) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIfun.processError(T4CTTIfun.java:1701) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.processError(T4CTTIoauthenticate.java:936) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIfun.receive(T4CTTIfun.java:969) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIfun.doRPC(T4CTTIfun.java:237) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.doOAUTH(T4CTTIoauthenticate.java:547) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.doOAUTHWithO5Logon(T4CTTIoauthenticate.java:1746) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.doOAUTH(T4CTTIoauthenticate.java:1493) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CTTIoauthenticate.doOAUTH(T4CTTIoauthenticate.java:1433) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CConnection.authenticateWithPassword(T4CConnection.java:2294) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CConnection.authenticateUserForLogon(T4CConnection.java:2231) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CConnection.logon(T4CConnection.java:1155) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.PhysicalConnection.connect(PhysicalConnection.java:1189) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.T4CDriverExtension.getConnection(T4CDriverExtension.java:106) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.OracleDriver.connect(OracleDriver.java:887) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at oracle.jdbc.driver.OracleDriver.connect(OracleDriver.java:694) ~[ojdbc17-23.7.0.25.01.jar:23.7.0.25.01]
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:370) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:207) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:752) ~[HikariCP-6.3.3.jar:?]
+	at com.zaxxer.hikari.pool.HikariPool$PoolEntryCreator.call(HikariPool.java:731) ~[HikariCP-6.3.3.jar:?]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[?:?]
+	at java.base/java.lang.Thread.run(Thread.java:1575) [?:?]
+2026-11-09 22:22:36 INFO  [SpringApplicationShutdownHook] GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-09 22:22:36 INFO  [tomcat-shutdown] GracefulShutdown - Graceful shutdown complete
+2026-11-09 22:22:36 INFO  [SpringApplicationShutdownHook] LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-09 22:22:36 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-11-09 22:25:25 INFO  [background-preinit] Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-11-09 22:25:25 INFO  [main] ReviewServiceApplication - Starting ReviewServiceApplication using Java 23 with PID 18048 (C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService\target\classes started by nvenk in C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService)
+2026-11-09 22:25:25 INFO  [main] ReviewServiceApplication - No active profile set, falling back to 1 default profile: "default"
+2026-11-09 22:25:27 INFO  [main] RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-09 22:25:27 INFO  [main] RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 87 ms. Found 1 JPA repository interface.
+2026-11-09 22:25:27 INFO  [main] GenericScope - BeanFactory id=d74b0327-89a1-30b8-8574-52eff9d73903
+2026-11-09 22:25:29 INFO  [main] TomcatWebServer - Tomcat initialized with port 5153 (http)
+2026-11-09 22:25:29 INFO  [main] Http11NioProtocol - Initializing ProtocolHandler ["http-nio-5153"]
+2026-11-09 22:25:29 INFO  [main] StandardService - Starting service [Tomcat]
+2026-11-09 22:25:29 INFO  [main] StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-11-09 22:25:29 INFO  [main] [/] - Initializing Spring embedded WebApplicationContext
+2026-11-09 22:25:29 INFO  [main] ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3203 ms
+2026-11-09 22:25:29 INFO  [main] LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-09 22:25:29 INFO  [main] Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-11-09 22:25:29 INFO  [main] RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-11-09 22:25:30 INFO  [main] SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-09 22:25:30 INFO  [main] HikariDataSource - HikariPool-1 - Starting...
+2026-11-09 22:25:31 INFO  [main] HikariPool - HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@35744f8
+2026-11-09 22:25:31 INFO  [main] HikariDataSource - HikariPool-1 - Start completed.
+2026-11-09 22:25:31 WARN  [main] deprecation - HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-09 22:25:31 INFO  [main] pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 19.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-09 22:25:32 INFO  [main] JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-09 22:25:35 INFO  [main] LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-09 22:25:35 WARN  [main] JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-09 22:25:37 INFO  [main] Http11NioProtocol - Starting ProtocolHandler ["http-nio-5153"]
+2026-11-09 22:25:37 INFO  [main] TomcatWebServer - Tomcat started on port 5153 (http) with context path '/'
+2026-11-09 22:25:37 INFO  [main] ReviewServiceApplication - Started ReviewServiceApplication in 12.058 seconds (process running for 13.62)
+2026-11-09 22:25:51 INFO  [http-nio-5153-exec-2] [/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-09 22:25:51 INFO  [http-nio-5153-exec-2] DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-11-09 22:25:51 INFO  [http-nio-5153-exec-2] DispatcherServlet - Completed initialization in 1 ms
+2026-11-09 22:25:51 INFO  [http-nio-5153-exec-2] ReviewController - Calling the review service to fetch the review for the provided movie id : 3
+2026-11-09 22:25:51 INFO  [http-nio-5153-exec-2] ReviewService - getReviewsByMovie :: Fetching the review for the given movie id : 3
+2026-11-09 22:26:01 INFO  [http-nio-5153-exec-3] ReviewController - Checking the review service status.
+2026-11-09 22:26:01 INFO  [http-nio-5153-exec-3] ReviewController - Review service status is :: STATUS : Service is up and running.
+2026-11-09 22:26:31 INFO  [http-nio-5153-exec-4] ReviewController - Calling the review service to create the review.
+2026-11-09 22:26:31 INFO  [http-nio-5153-exec-4] ReviewService - createReview :: Creating or Adding a review started.
+2026-11-09 22:26:31 ERROR [http-nio-5153-exec-4] ReviewService - Movie Service unavailable. Reason : Connection refused: getsockopt executing GET http://localhost:5152/movies/51
+2026-11-09 22:26:32 INFO  [http-nio-5153-exec-4] ReviewService - createReview :: Creating or Adding a review started.
+2026-11-09 22:26:32 ERROR [http-nio-5153-exec-4] ReviewService - Movie Service unavailable. Reason : Connection refused: getsockopt executing GET http://localhost:5152/movies/51
+2026-11-09 22:26:32 INFO  [http-nio-5153-exec-4] ReviewService - createReview :: Creating or Adding a review started.
+2026-11-09 22:26:32 ERROR [http-nio-5153-exec-4] ReviewService - Movie Service unavailable. Reason : Connection refused: getsockopt executing GET http://localhost:5152/movies/51
+2026-11-09 22:26:32 ERROR [http-nio-5153-exec-4] ReviewService - Movie Service unavailable. Reason : Movie service is unavailable.
+2026-11-09 22:53:58 INFO  [SpringApplicationShutdownHook] GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-09 22:53:58 INFO  [tomcat-shutdown] GracefulShutdown - Graceful shutdown complete
+2026-11-09 22:53:58 INFO  [SpringApplicationShutdownHook] LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-09 22:53:58 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-11-09 22:53:58 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-11-09 22:55:23 INFO  [background-preinit] Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-11-09 22:55:24 INFO  [main] ReviewServiceApplication - Starting ReviewServiceApplication using Java 17.0.20.1 with PID 7660 (C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService\target\classes started by nvenk in C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService)
+2026-11-09 22:55:24 INFO  [main] ReviewServiceApplication - The following 1 profile is active: "prod"
+2026-11-09 22:55:25 INFO  [main] RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-09 22:55:25 INFO  [main] RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 52 ms. Found 1 JPA repository interface.
+2026-11-09 22:55:25 INFO  [main] GenericScope - BeanFactory id=d74b0327-89a1-30b8-8574-52eff9d73903
+2026-11-09 22:55:26 INFO  [main] TomcatWebServer - Tomcat initialized with port 5153 (http)
+2026-11-09 22:55:26 INFO  [main] Http11NioProtocol - Initializing ProtocolHandler ["http-nio-5153"]
+2026-11-09 22:55:26 INFO  [main] StandardService - Starting service [Tomcat]
+2026-11-09 22:55:26 INFO  [main] StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-11-09 22:55:26 INFO  [main] [/] - Initializing Spring embedded WebApplicationContext
+2026-11-09 22:55:26 INFO  [main] ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 2813 ms
+2026-11-09 22:55:27 INFO  [main] LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-09 22:55:28 INFO  [main] Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-11-09 22:55:28 INFO  [main] RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-11-09 22:55:28 INFO  [main] SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-09 22:55:28 INFO  [main] HikariDataSource - HikariPool-1 - Starting...
+2026-11-09 22:55:28 INFO  [main] HikariPool - HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@2fcffc05
+2026-11-09 22:55:28 INFO  [main] HikariDataSource - HikariPool-1 - Start completed.
+2026-11-09 22:55:29 WARN  [main] deprecation - HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-09 22:55:29 INFO  [main] pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 19.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-09 22:55:29 INFO  [main] JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-09 22:55:32 INFO  [main] LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-09 22:55:32 WARN  [main] JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-09 22:55:34 INFO  [main] Http11NioProtocol - Starting ProtocolHandler ["http-nio-5153"]
+2026-11-09 22:55:34 INFO  [main] TomcatWebServer - Tomcat started on port 5153 (http) with context path '/'
+2026-11-09 22:55:34 INFO  [main] ReviewServiceApplication - Started ReviewServiceApplication in 11.251 seconds (process running for 19.784)
+2026-11-09 22:56:11 INFO  [SpringApplicationShutdownHook] GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-09 22:56:11 INFO  [tomcat-shutdown] GracefulShutdown - Graceful shutdown complete
+2026-11-09 22:56:11 INFO  [SpringApplicationShutdownHook] LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-09 22:56:11 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-11-09 22:56:11 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-11-09 22:56:28 INFO  [background-preinit] Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-11-09 22:56:29 INFO  [main] ReviewServiceApplication - Starting ReviewServiceApplication using Java 17.0.20.1 with PID 35904 (C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService\target\classes started by nvenk in C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService)
+2026-11-09 22:56:29 INFO  [main] ReviewServiceApplication - The following 1 profile is active: "prod"
+2026-11-09 22:56:30 INFO  [main] RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-09 22:56:30 INFO  [main] RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 73 ms. Found 1 JPA repository interface.
+2026-11-09 22:56:30 INFO  [main] GenericScope - BeanFactory id=d74b0327-89a1-30b8-8574-52eff9d73903
+2026-11-09 22:56:31 INFO  [main] TomcatWebServer - Tomcat initialized with port 5154 (http)
+2026-11-09 22:56:31 INFO  [main] Http11NioProtocol - Initializing ProtocolHandler ["http-nio-5154"]
+2026-11-09 22:56:31 INFO  [main] StandardService - Starting service [Tomcat]
+2026-11-09 22:56:31 INFO  [main] StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-11-09 22:56:34 INFO  [main] [/] - Initializing Spring embedded WebApplicationContext
+2026-11-09 22:56:34 INFO  [main] ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 5306 ms
+2026-11-09 22:56:35 INFO  [main] LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-09 22:56:35 INFO  [main] Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-11-09 22:56:35 INFO  [main] RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-11-09 22:56:35 INFO  [main] SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-09 22:56:35 INFO  [main] HikariDataSource - HikariPool-1 - Starting...
+2026-11-09 22:56:36 INFO  [main] HikariPool - HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@10ba9780
+2026-11-09 22:56:36 INFO  [main] HikariDataSource - HikariPool-1 - Start completed.
+2026-11-09 22:56:36 WARN  [main] deprecation - HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-09 22:56:36 INFO  [main] pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 19.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-09 22:56:37 INFO  [main] JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-09 22:56:38 INFO  [main] LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-09 22:56:38 WARN  [main] JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-09 22:56:40 INFO  [main] Http11NioProtocol - Starting ProtocolHandler ["http-nio-5154"]
+2026-11-09 22:56:40 INFO  [main] TomcatWebServer - Tomcat started on port 5154 (http) with context path '/'
+2026-11-09 22:56:40 INFO  [main] ReviewServiceApplication - Started ReviewServiceApplication in 12.26 seconds (process running for 13.333)
+2026-11-09 22:56:46 INFO  [SpringApplicationShutdownHook] GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-09 22:56:46 INFO  [tomcat-shutdown] GracefulShutdown - Graceful shutdown complete
+2026-11-09 22:56:46 INFO  [SpringApplicationShutdownHook] LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-09 22:56:46 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-11-09 22:56:46 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-11-16 19:44:51 INFO  [background-preinit] Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-11-16 19:44:52 INFO  [main] ReviewServiceApplication - Starting ReviewServiceApplication using Java 17.0.20.1 with PID 31648 (C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService\target\classes started by nvenk in C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService)
+2026-11-16 19:44:52 INFO  [main] ReviewServiceApplication - The following 1 profile is active: "prod"
+2026-11-16 19:44:53 INFO  [main] RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-16 19:44:53 INFO  [main] RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 53 ms. Found 1 JPA repository interface.
+2026-11-16 19:44:54 INFO  [main] GenericScope - BeanFactory id=d74b0327-89a1-30b8-8574-52eff9d73903
+2026-11-16 19:44:55 INFO  [main] TomcatWebServer - Tomcat initialized with port 5153 (http)
+2026-11-16 19:44:55 INFO  [main] Http11NioProtocol - Initializing ProtocolHandler ["http-nio-5153"]
+2026-11-16 19:44:55 INFO  [main] StandardService - Starting service [Tomcat]
+2026-11-16 19:44:55 INFO  [main] StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-11-16 19:44:55 INFO  [main] [/] - Initializing Spring embedded WebApplicationContext
+2026-11-16 19:44:55 INFO  [main] ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 3673 ms
+2026-11-16 19:44:56 INFO  [main] LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-16 19:44:56 INFO  [main] Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-11-16 19:44:56 INFO  [main] RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-11-16 19:44:57 INFO  [main] SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-16 19:44:57 INFO  [main] HikariDataSource - HikariPool-1 - Starting...
+2026-11-16 19:44:57 INFO  [main] HikariPool - HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@3691d4da
+2026-11-16 19:44:57 INFO  [main] HikariDataSource - HikariPool-1 - Start completed.
+2026-11-16 19:44:57 WARN  [main] deprecation - HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-16 19:44:58 INFO  [main] pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 19.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-16 19:44:59 INFO  [main] JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-16 19:45:01 INFO  [main] LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-16 19:45:02 WARN  [main] JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-16 19:45:07 INFO  [main] Http11NioProtocol - Starting ProtocolHandler ["http-nio-5153"]
+2026-11-16 19:45:07 INFO  [main] TomcatWebServer - Tomcat started on port 5153 (http) with context path '/'
+2026-11-16 19:45:07 INFO  [main] ReviewServiceApplication - Started ReviewServiceApplication in 16.215 seconds (process running for 26.204)
+2026-11-16 19:48:29 INFO  [SpringApplicationShutdownHook] GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-11-16 19:48:29 INFO  [tomcat-shutdown] GracefulShutdown - Graceful shutdown complete
+2026-11-16 19:48:29 INFO  [SpringApplicationShutdownHook] LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-11-16 19:48:29 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-11-16 19:48:29 INFO  [SpringApplicationShutdownHook] HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-11-17 07:51:50 INFO  [background-preinit] Version - HV000001: Hibernate Validator 8.0.3.Final
+2026-11-17 07:51:50 INFO  [main] ReviewServiceApplication - Starting ReviewServiceApplication using Java 17.0.20.1 with PID 32372 (C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService\target\classes started by nvenk in C:\Users\nvenk\VK\Project_Movie_Review_System\ReviewService)
+2026-11-17 07:51:50 INFO  [main] ReviewServiceApplication - The following 1 profile is active: "prod"
+2026-11-17 07:51:52 INFO  [main] RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-11-17 07:51:52 INFO  [main] RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 77 ms. Found 1 JPA repository interface.
+2026-11-17 07:51:53 INFO  [main] GenericScope - BeanFactory id=d74b0327-89a1-30b8-8574-52eff9d73903
+2026-11-17 07:51:54 INFO  [main] TomcatWebServer - Tomcat initialized with port 5153 (http)
+2026-11-17 07:51:54 INFO  [main] Http11NioProtocol - Initializing ProtocolHandler ["http-nio-5153"]
+2026-11-17 07:51:54 INFO  [main] StandardService - Starting service [Tomcat]
+2026-11-17 07:51:54 INFO  [main] StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-11-17 07:51:55 INFO  [main] [/] - Initializing Spring embedded WebApplicationContext
+2026-11-17 07:51:55 INFO  [main] ServletWebServerApplicationContext - Root WebApplicationContext: initialization completed in 4012 ms
+2026-11-17 07:51:56 INFO  [main] LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-11-17 07:51:56 INFO  [main] Version - HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-11-17 07:51:56 INFO  [main] RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-11-17 07:51:56 INFO  [main] SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-11-17 07:51:56 INFO  [main] HikariDataSource - HikariPool-1 - Starting...
+2026-11-17 07:51:57 INFO  [main] HikariPool - HikariPool-1 - Added connection oracle.jdbc.driver.T4CConnection@50d05167
+2026-11-17 07:51:57 INFO  [main] HikariDataSource - HikariPool-1 - Start completed.
+2026-11-17 07:51:57 WARN  [main] deprecation - HHH90000025: OracleDialect does not need to be specified explicitly using 'hibernate.dialect' (remove the property setting and it will be selected by default)
+2026-11-17 07:51:57 INFO  [main] pooling - HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 19.3
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-11-17 07:51:58 INFO  [main] JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-11-17 07:52:01 INFO  [main] LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-11-17 07:52:02 WARN  [main] JpaBaseConfiguration$JpaWebConfiguration - spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-11-17 07:52:06 INFO  [main] Http11NioProtocol - Starting ProtocolHandler ["http-nio-5153"]
+2026-11-17 07:52:06 INFO  [main] TomcatWebServer - Tomcat started on port 5153 (http) with context path '/'
+2026-11-17 07:52:07 INFO  [main] ReviewServiceApplication - Started ReviewServiceApplication in 17.06 seconds (process running for 18.428)
+2026-11-17 07:59:42 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m15s279ms607µs600ns).
+2026-11-17 09:13:47 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=49m2s173ms250µs600ns).
+2026-11-17 10:17:32 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1h3m44s788ms294µs900ns).
+2026-11-17 10:24:51 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m19s318ms14µs400ns).
+2026-11-17 10:34:33 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=6m41s408ms274µs400ns).
+2026-11-17 10:51:15 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m42s713ms289µs900ns).
+2026-11-17 11:29:24 INFO  [http-nio-5153-exec-1] [/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-11-17 11:29:24 INFO  [http-nio-5153-exec-1] DispatcherServlet - Initializing Servlet 'dispatcherServlet'
+2026-11-17 11:29:24 INFO  [http-nio-5153-exec-1] DispatcherServlet - Completed initialization in 6 ms
+2026-11-17 11:29:25 INFO  [http-nio-5153-exec-1] ReviewController - Calling the review service to fetch the review for the provided movie id : 3
+2026-11-17 11:29:25 INFO  [http-nio-5153-exec-1] ReviewService - getReviewsByMovie :: Fetching the review for the given movie id : 3
+2026-11-17 12:03:36 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=4m48s457ms529µs).
+2026-11-17 12:40:01 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=30m23s179ms864µs100ns).
+2026-11-17 12:59:32 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=12m30s720ms499µs).
+2026-11-17 13:17:06 WARN  [HikariPool-1:housekeeper] HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=2m32s690ms119µs200ns).
